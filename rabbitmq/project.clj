@@ -7,9 +7,9 @@
   :source-paths ["src/main/clojure"]
   :java-source-paths ["src/main/java"]
   :jvm-opts ["-Dcom.sun.management.jmxremote"]
-  :dependencies [[org.clojure/clojure "1.12.6"]
-                 [jepsen "0.3.15"]
-                 [com.rabbitmq/amqp-client "5.37.0"
+  :dependencies [[org.clojure/clojure "1.12.7"]
+                 [jepsen "0.3.16"]
+                 [com.rabbitmq/amqp-client "5.38.0"
                   :exclusions [org.slf4j/slf4j-api]]
                  ]
   :exclusions [org.slf4j/log4j-over-slf4j
