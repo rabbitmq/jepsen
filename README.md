@@ -6,7 +6,7 @@
 
 ```shell
 cd docker
-ssh-keygen -t ed25519 -m pem -f shared/jepsen-bot -C jepsen-bot -N ''
+ssh-keygen -t rsa -b 4096 -m PEM -f shared/jepsen-bot -C jepsen-bot -N ''
 docker compose up --detach
 ./provision.sh
 ```
